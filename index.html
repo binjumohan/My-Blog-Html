@@ -1,0 +1,59 @@
+<!-- index.html page is compulsory in GitHub  , its a rquirement-->
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Blog Post</title>
+ </head>
+ <body>
+    <header>
+        <h1>Welcome to My Blog</h1>
+    </header>
+    <!-- nav tag can be used either inside or outside the header tag -->
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#post">Blog Post</a></li>
+            <li><a href="#contact">Contact</a></li>
+               
+        </ul>
+    </nav>
+    <main>
+        <section id="about">
+            <h2>Our Story</h2>
+            <p>
+                This sections contains some introductory text about us
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sit optio repellendus unde minima ducimus, recusandae blanditiis consectetur porro asperiores necessitatibus commodi quisquam illum magnam natus. Recusandae qui nam corrupti optio?
+            </p>
+        </section>
+
+        <!-- Blog post content -->
+         <article id="post" >
+            <h2>My recent blog post</h2>
+            <p>This article is a content of a news. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nam at ipsum necessitatibus excepturi deserunt esse rem officia, tenetur odio voluptatum sint eum repellat pariatur adipisci cum voluptatem sapiente incidunt minus.</p>
+         </article>
+
+         <section id="conact">
+            <h3>Give us your feedback</h3>
+            <form action="" method="post">
+                <!-- text input for  name-->
+                 <label for="name">Your name</label>
+                 <br>
+                 <input type="text" name="name" id="name" placeholder="E.g John Smith">
+                 <br>
+                 <!-- textinput for feedback -->
+                  <label for="feedback"> Your feedback</label>
+                  <br>
+                  <textarea name="feedback" id="feedback" cols="30" rows="5"></textarea>
+                  <br><br>
+                  <button type="submit">Submit Feedback</button>
+            </form>
+         </section>
+    </main>
+    <footer>
+        <p>&copy;2025 My blog Post . All rights reserved</p>
+    </footer>
+ </body>
+ </html>
