@@ -41,13 +41,57 @@
                 <!-- text input for  name-->
                  <label for="name">Your name</label>
                  <br>
-                 <input type="text" name="name" id="name" placeholder="E.g John Smith">
+                 <input type="text" name="name" id="name" placeholder="E.g John Smith" required minlength="3" maxlength="50">
                  <br>
+                 <br>
+                <!-- text input for  email-->
+                 <label for="email">Your email</label>
+                 <br>
+                 <input type="text" name="email" id="email"  required >
+                 <br>
+                 <br>
+                <!-- text input for  phone number  format - 123-456-7896-->
+                 <label for="phone">Your Phone number</label>
+                 <br>
+                 <input type="tel" name="phone" id="phone" placeholder="eg. 123-456-7897"  pattern="/d{3}-/d{3}-/d{4}">
+                 <br>
+                 <br>
+                  <!-- textinput for feedback -->
+                  <label for="website"> Your Website(optional)</label>
+                  <br>
+                  <input type="url" name="url" id="url" placeholder="http://www.example.com">
+                  <br><br>
                  <!-- textinput for feedback -->
-                  <label for="feedback"> Your feedback</label>
+                  <label for="feedback"> Your thoughts</label>
                   <br>
                   <textarea name="feedback" id="feedback" cols="30" rows="5"></textarea>
                   <br><br>
+                 <!-- rate their experience -->
+                  <p>How would you rate this blog</p>
+                  <input type="radio" name="rating" id="good" value="good" required checked>
+                  <label for="good">Good</label>
+                   <input type="radio" name="rating" id="neutral" value="neutral" required>
+                  <label for="neutral">neutral</label>
+                   <input type="radio" name="rating" id="bad" value="bad" required>
+                  <label for="bad">bad</label>
+                  <br>
+                  <br>
+                  <!-- newsletter  signup-->
+                   <input type="checkbox" name="newsletter" id="newsletter" value="yes" checked>
+                   <label for="newsletter"> sign up for our newsletter</label>
+                   <br>
+                   <br>
+                   <!-- newsletter topic -->
+                    <label for="topic">Choose a topic</label>
+                    <br>
+                    <select name="topic" id="topic">
+                        <option value="">---Please choose an option ---</option>
+                        <option value="general">General</option>
+                        <option value="suggestions">suggestions</option>
+                        <option value="questions">questions</option>
+                    </select>
+                    <br>
+                    <br>
                   <button type="submit">Submit Feedback</button>
             </form>
          </section>
